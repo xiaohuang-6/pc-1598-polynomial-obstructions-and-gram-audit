@@ -1,0 +1,155 @@
+{
+  "checked_by_calculation": [
+    {
+      "claim": "Sign of B = -(omega_n(n-2)/n) int rho_alpha^2 (2(H-u))^{(n-4)/2} dH int |grad u|^2 at n=4",
+      "computed_value": "sign=-1 (-1/2*omega_4)",
+      "detail": "Eq. (12) omits the leading minus sign in the printed PDF; the very next line restores '-omega_4/2 C_2 alpha^{-1}' in D_alpha.",
+      "flagged": true,
+      "id": "AUD-01",
+      "mode": "checked_by_calculation",
+      "printed_value": "sign=+1 (+omega_4/2)",
+      "severity": "typo_sign_error",
+      "source": "arXiv:1505.07971v1, p. 7, Eq. (12) (visual PNG inspected)"
+    },
+    {
+      "claim": "alpha-scaling exponents (pow_A, pow_B) for n=3, 4, 5",
+      "computed_value": "n=3:(1/2,-1/2), n=4:(0,-1), n=5:(-1/2,-3/2)",
+      "detail": "SymPy confirms all three cases satisfy pow_A - pow_B = 1 so B dominates as alpha -> 0+.",
+      "flagged": false,
+      "id": "AUD-02",
+      "mode": "checked_by_calculation",
+      "printed_value": "n=3:(1/2,-1/2), n=4:(0,-1), n=5:(-1/2,-3/2)",
+      "severity": "match",
+      "source": "arXiv:1505.07971v1, pp. 6-7, Eqs. (9),(11),(13)"
+    },
+    {
+      "claim": "B vanishes identically for n=2 in Eq. (10)",
+      "computed_value": "B_prefactor = 0",
+      "detail": "d/dH[(2(H-u))^{(n-2)/2}] = 0 identically at n=2, so Hopf discriminant stays >= 0 even on arbitrarily wide shells.",
+      "flagged": false,
+      "id": "AUD-03",
+      "mode": "checked_by_calculation",
+      "printed_value": "B = 0",
+      "severity": "match",
+      "source": "arXiv:1505.07971v1, p. 7, Remark"
+    },
+    {
+      "claim": "Benney matrix equivalence at n=3 (degree 4) and u_0=0 normalization",
+      "computed_value": "rows_matched=3, char_poly=True, u0_explicit=False",
+      "detail": "Exact 3x3 Benney matrix matches SymPy verbatim; Cor. 1.2 omits restating the p -> p - u_0 Galilean shift from p. 2 (already normalized).",
+      "flagged": true,
+      "id": "AUD-04",
+      "mode": "checked_by_calculation",
+      "printed_value": "3x3 PDE matches; F = 1/4 p^4 + u_1 p^2 + u_2 p + u_3 (u_0 implicit)",
+      "severity": "minor_omission",
+      "source": "arXiv:0804.2187v1, p. 3, Cor. 1.2 (visual PNG inspected)"
+    },
+    {
+      "claim": "Consistency of theorem statement with summary prose on p. 3",
+      "computed_value": "Galilean frame sets u_0=0 so 'do not depend on t' in shifted frame = traveling wave in lab frame",
+      "detail": "Line 129 writes 'only solutions in this regime are autonomous ones' while Thm 1.1 (after shifting u_0=0) gives traveling waves.",
+      "flagged": true,
+      "id": "AUD-05",
+      "mode": "checked_by_calculation",
+      "printed_value": "prose='autonomous', theorem='traveling_wave'",
+      "severity": "minor_terminology_slip",
+      "source": "arXiv:1706.05175v1, p. 3, Theorem 1.1 vs preceding prose (visual PNG inspected)"
+    },
+    {
+      "claim": "Third-order resonant mode V_hat_3(1, 2) cancelling obstruction +1/32 at r=-1/2",
+      "computed_value": "V_hat_3(1,2) = -1/32",
+      "detail": "Exact rational HJ expansion through M=7 reproduces V_hat_3(1,2) = -1/32 exactly (and discovers V_hat_5(1,2)=1115/73728, V_hat_5(1,3)=55/73728).",
+      "flagged": false,
+      "id": "AUD-06",
+      "mode": "checked_by_calculation",
+      "printed_value": "obstruction = +1/32 => V_hat_3(1,2) = -1/32",
+      "severity": "match",
+      "source": "Accepted submission #8717 (check_1598.py line 75)"
+    },
+    {
+      "claim": "Regularity order J=1800 vs minimal valid integer satisfying exact Nash-Moser inequalities",
+      "computed_value": "min(d=16): J=216 (8.33x smaller); min(d=12): J=168 (10.71x smaller)",
+      "detail": "#8717's tuple is strictly valid with large slack; tighter valid tuples exist at both d=16 and d=12 (from PROOF.md line 224's j+11 max loss).",
+      "flagged": true,
+      "id": "AUD-07",
+      "mode": "checked_by_calculation",
+      "printed_value": "d=16, j0=18, A=288, B*=72, J=1800",
+      "severity": "non_sharp_constant",
+      "source": "Accepted submission #8717 (PROOF.md Sec. 4-5)"
+    },
+    {
+      "claim": "Quantitative status of Gram decay / B_0 < 1/2 estimate (untested in #8717 script)",
+      "computed_value": "B_0(0.10)=0.077962, eps_crit(B_0=0.5)=0.489677 on J_10 (Q=36)",
+      "detail": "Original #8717 check script only tested local algebraic identities; T3 computes actual G = id + K on J_6..J_12 and high-|k| rays up to |k|=30.",
+      "flagged": true,
+      "id": "AUD-08",
+      "mode": "checked_by_calculation",
+      "printed_value": "untested in check_1598.py",
+      "severity": "untested_gap_filled",
+      "source": "Accepted submission #8717 check report (limits)"
+    },
+    {
+      "claim": "Catalogue status synchronization after #8717 acceptance (2026-12-26)",
+      "computed_value": "live_page='solved' (accepted #8717, AI-checked, expert review pending)",
+      "detail": "Problem statement is answered negatively by #8717; full classification and non-TI integrable systems remain explicitly open.",
+      "flagged": true,
+      "id": "AUD-09",
+      "mode": "checked_by_calculation",
+      "printed_value": "queue_100.json='open'",
+      "severity": "status_update_note",
+      "source": "queue_100.json vs live PC-001598 page"
+    },
+    {
+      "claim": "Forced resonant counterterm modes at |p|=3 and strictly inside {|p|>3} through M=7",
+      "computed_value": "M=5 hits (1,3) at p=-3 (55/73728); total modes strictly inside |p|>3 through M=7: 1",
+      "detail": "First forced counterterm on |p|=3 appears at O(eps^5); modes strictly inside |p|>3 appear by O(eps^7) (see results_t2.json).",
+      "flagged": true,
+      "id": "AUD-10",
+      "mode": "checked_by_calculation",
+      "printed_value": "#8717 exhibits only O(eps^3) mode (1,2) at |p|=2",
+      "severity": "new_quantitative_finding",
+      "source": "T2 resonance atlas vs #8717 Theorem ({|p| > 3})"
+    }
+  ],
+  "checked_by_calculation_count": 10,
+  "flagged_count": 7,
+  "manual_reading_only": [
+    {
+      "id": "MAN-01",
+      "mode": "manual_reading_only",
+      "note": "Heidelberg 2025 workshop problem list (posted 13 Feb 2026) restating Bialy's n=1 uniqueness question; visually inspected PNG 2602_p1.png.",
+      "source": "arXiv:2602.12896v1, p. 2, Question 3"
+    },
+    {
+      "id": "MAN-02",
+      "mode": "manual_reading_only",
+      "note": "Establishes n>=3 rigidity at infinity via Burago-Ivanov flatness + generalized Birkhoff theorem (Arnaud 2010) + Hopf Riccati method; visually inspected PNGs 1505_p2.png & 1505_p3.png.",
+      "source": "arXiv:1505.07971v1, pp. 1-3, Thm 1.1, Thm 1.2, Example 1, Remark 3"
+    },
+    {
+      "id": "MAN-03",
+      "mode": "manual_reading_only",
+      "note": "Survey of total integrability (C^0-integrability) and effective rigidity bounds for billiards; contextual background, no contradiction to #8717.",
+      "source": "arXiv:2510.03790v2 (Bialy & Mironov, Oct 2025)"
+    },
+    {
+      "id": "MAN-04",
+      "mode": "manual_reading_only",
+      "note": "Odd-n Benney-chain rigidity with 1 real root and continuous factorization; complements T1 (which handles arbitrary root multiplicities perturbatively).",
+      "source": "arXiv:1706.05175v1 (Bialy & Mironov, 2017)"
+    },
+    {
+      "id": "MAN-05",
+      "mode": "manual_reading_only",
+      "note": "Background survey on polynomial-in-momenta integrals for billiard problems.",
+      "source": "arXiv:1804.01686 (Bialy & Mironov survey on polynomial integrals)"
+    },
+    {
+      "id": "MAN-06",
+      "mode": "manual_reading_only",
+      "note": "Full Nash-Moser proof read line-by-line; algebraic steps (1)-(3) and (10)-(13) checked; smoothing/interpolation/inverse bounds remain standard sketches without explicit constants C_j.",
+      "source": "Accepted #8717 (bochencs, 26 Dec 2026), PROOF.md Sec. 1-6"
+    }
+  ],
+  "manual_reading_only_count": 6
+}

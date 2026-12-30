@@ -1,0 +1,255 @@
+{
+  "all_degree_ray_obstruction": {
+    "ray_formula_rows": [
+      {
+        "coeff_arb_80dps": "0.2500000000000000000000000",
+        "coeff_fraction": "1/4",
+        "double_factorial": 1,
+        "even_power_2j": 2,
+        "independent_of_higher_w_and_even_terms": true,
+        "j": 1,
+        "obstruction_order": 2
+      },
+      {
+        "coeff_arb_80dps": "0.1875000000000000000000000",
+        "coeff_fraction": "3/16",
+        "double_factorial": 3,
+        "even_power_2j": 4,
+        "independent_of_higher_w_and_even_terms": true,
+        "j": 2,
+        "obstruction_order": 3
+      },
+      {
+        "coeff_arb_80dps": "0.1562500000000000000000000",
+        "coeff_fraction": "5/32",
+        "double_factorial": 15,
+        "even_power_2j": 6,
+        "independent_of_higher_w_and_even_terms": true,
+        "j": 3,
+        "obstruction_order": 4
+      },
+      {
+        "coeff_arb_80dps": "0.1367187500000000000000000",
+        "coeff_fraction": "35/256",
+        "double_factorial": 105,
+        "even_power_2j": 8,
+        "independent_of_higher_w_and_even_terms": true,
+        "j": 4,
+        "obstruction_order": 5
+      },
+      {
+        "coeff_arb_80dps": "0.1230468750000000000000000",
+        "coeff_fraction": "63/512",
+        "double_factorial": 945,
+        "even_power_2j": 10,
+        "independent_of_higher_w_and_even_terms": true,
+        "j": 5,
+        "obstruction_order": 6
+      }
+    ],
+    "seed_checks": [
+      {
+        "O2_vertex_obstructions": [
+          {
+            "R2_at_slope": "1/4",
+            "mode": [
+              2,
+              0
+            ],
+            "slope": "0"
+          },
+          {
+            "R2_at_slope": "1/4",
+            "mode": [
+              2,
+              2
+            ],
+            "slope": "-1"
+          }
+        ],
+        "seed": "two_wave_10_11",
+        "separating_functionals": [
+          {
+            "functional": [
+              1,
+              -1
+            ],
+            "vertex": [
+              1,
+              0
+            ]
+          },
+          {
+            "functional": [
+              -1,
+              3
+            ],
+            "vertex": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "O2_vertex_obstructions": [
+          {
+            "R2_at_slope": "1/2",
+            "mode": [
+              4,
+              2
+            ],
+            "slope": "-1/2"
+          },
+          {
+            "R2_at_slope": "-7/32",
+            "mode": [
+              2,
+              4
+            ],
+            "slope": "-2"
+          }
+        ],
+        "seed": "three_wave_10_21_12",
+        "separating_functionals": [
+          {
+            "functional": [
+              1,
+              0
+            ],
+            "vertex": [
+              2,
+              1
+            ]
+          },
+          {
+            "functional": [
+              -3,
+              4
+            ],
+            "vertex": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "two_center_oddness_lemma_deg5_verified": true
+  },
+  "benney_matrix_equivalence": {
+    "2": {
+      "char_poly_matches_Fp": true,
+      "degree_F": 3,
+      "pde_rows_matched": 2
+    },
+    "3": {
+      "char_poly_matches_Fp": true,
+      "degree_F": 4,
+      "pde_rows_matched": 3
+    },
+    "4": {
+      "char_poly_matches_Fp": true,
+      "degree_F": 5,
+      "pde_rows_matched": 4
+    },
+    "5": {
+      "char_poly_matches_Fp": true,
+      "degree_F": 6,
+      "pde_rows_matched": 5
+    }
+  },
+  "scope_note": "Applies to any formal power-series deformation V = sum_{d>=1} eps^d V_d with zero spatial-mean modes, non-collinear trigonometric-polynomial V_1, and supp(V_d) subseteq d * conv(supp(V_1)) (covering both V = eps V_1 and the perturbative #8717 family). Does not exclude non-perturbative fixed-eps polynomial integrals without a formal eps-series.",
+  "theorem": "T1",
+  "ti_at_infinity_radius_bound": {
+    "cases": [
+      {
+        "H_TI": "2.0000000000000000000",
+        "R_TI": "1.0000000000000000000",
+        "R_star": "6.0000000000000000000",
+        "case": "autonomous_deg2",
+        "degree": 2,
+        "fp_over_leading_lb": "1.0000000000000000000"
+      },
+      {
+        "H_TI": "21.000000000000000000",
+        "R_TI": "4.0000000000000000000",
+        "R_star": "28.000000000000000000",
+        "case": "traveling_deg2",
+        "degree": 2,
+        "fp_over_leading_lb": "0.92857142857142857143"
+      },
+      {
+        "H_TI": "2053267.2656250000000",
+        "R_TI": "52.000000000000000000",
+        "R_star": "209.12500000000000000",
+        "case": "traveling_deg4_squared",
+        "degree": 4,
+        "fp_over_leading_lb": "0.87567244471010161387"
+      }
+    ],
+    "leading_coeff_constant_proved": true
+  },
+  "title": "Polynomial-integral implication and all-degree perturbative non-existence",
+  "universal_v2_2_1": {
+    "deg_checks": [
+      {
+        "R2_2_0_equals_a2_over_4": true,
+        "R2_2_2_equals_b2_over_4": true,
+        "V2_2_1_universal": 1,
+        "deg_F": 3,
+        "deg_Q": 0,
+        "forced_zero_at_O2": true
+      },
+      {
+        "R2_2_0_equals_a2_over_4": true,
+        "R2_2_2_equals_b2_over_4": true,
+        "V2_2_1_universal": 1,
+        "deg_F": 4,
+        "deg_Q": 1,
+        "forced_zero_at_O2": true
+      },
+      {
+        "R2_2_0_equals_a2_over_4": true,
+        "R2_2_2_equals_b2_over_4": true,
+        "V2_2_1_universal": 1,
+        "deg_F": 5,
+        "deg_Q": 2,
+        "forced_zero_at_O2": false
+      },
+      {
+        "R2_2_0_equals_a2_over_4": true,
+        "R2_2_2_equals_b2_over_4": true,
+        "V2_2_1_universal": 1,
+        "deg_F": 6,
+        "deg_Q": 3,
+        "forced_zero_at_O2": false
+      },
+      {
+        "R2_2_0_equals_a2_over_4": true,
+        "R2_2_2_equals_b2_over_4": true,
+        "V2_2_1_universal": 1,
+        "deg_F": 7,
+        "deg_Q": 4,
+        "forced_zero_at_O2": false
+      },
+      {
+        "R2_2_0_equals_a2_over_4": true,
+        "R2_2_2_equals_b2_over_4": true,
+        "V2_2_1_universal": 1,
+        "deg_F": 8,
+        "deg_Q": 5,
+        "forced_zero_at_O2": false
+      },
+      {
+        "R2_2_0_equals_a2_over_4": true,
+        "R2_2_2_equals_b2_over_4": true,
+        "V2_2_1_universal": 1,
+        "deg_F": 9,
+        "deg_Q": 6,
+        "forced_zero_at_O2": false
+      }
+    ],
+    "universal_V2_2_1_fraction": "1"
+  }
+}

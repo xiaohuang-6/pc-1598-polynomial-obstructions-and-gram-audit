@@ -1,0 +1,231 @@
+{
+  "bialy_exponents_sympy": {
+    "n2_B_identically_zero": true,
+    "pow_A_minus_pow_B_equals_1": true,
+    "table": [
+      {
+        "B_negative_for_nonconst": false,
+        "B_prefactor_over_omega_n": "0",
+        "alpha_pow_A": "1",
+        "alpha_pow_B": "0",
+        "n": 2
+      },
+      {
+        "B_negative_for_nonconst": true,
+        "B_prefactor_over_omega_n": "-1/3",
+        "alpha_pow_A": "1/2",
+        "alpha_pow_B": "-1/2",
+        "n": 3
+      },
+      {
+        "B_negative_for_nonconst": true,
+        "B_prefactor_over_omega_n": "-1/2",
+        "alpha_pow_A": "0",
+        "alpha_pow_B": "-1",
+        "n": 4
+      },
+      {
+        "B_negative_for_nonconst": true,
+        "B_prefactor_over_omega_n": "-3/5",
+        "alpha_pow_A": "-1/2",
+        "alpha_pow_B": "-3/2",
+        "n": 5
+      },
+      {
+        "B_negative_for_nonconst": true,
+        "B_prefactor_over_omega_n": "-2/3",
+        "alpha_pow_A": "-1",
+        "alpha_pow_B": "-2",
+        "n": 6
+      }
+    ]
+  },
+  "finite_shell_eigenvalues": {
+    "n3_exact_sine": [
+      {
+        "E1_times_Q3_exact": "28.76213500091179699656686",
+        "kappa_sqrt_E1_crit": "9.289047583188245838414344",
+        "lam": 2.0,
+        "quad_error": 1.0120510025501302e-79
+      },
+      {
+        "E1_times_Q3_exact": "4.934802200544679309417245",
+        "kappa_sqrt_E1_crit": "3.847649490485592286632109",
+        "lam": 4.0,
+        "quad_error": 0.0
+      },
+      {
+        "E1_times_Q3_exact": "1.233700550136169827354311",
+        "kappa_sqrt_E1_crit": "1.923824745242796143316055",
+        "lam": 9.0,
+        "quad_error": 0.0
+      },
+      {
+        "E1_times_Q3_exact": "0.5483113556160754788241384",
+        "kappa_sqrt_E1_crit": "1.282549830161864095544036",
+        "lam": 16.0,
+        "quad_error": 0.0
+      },
+      {
+        "E1_times_Q3_exact": "0.3084251375340424568385778",
+        "kappa_sqrt_E1_crit": "0.9619123726213980716580273",
+        "lam": 25.0,
+        "quad_error": 0.0
+      },
+      {
+        "E1_times_Q3_exact": "0.06092348395734171986934871",
+        "kappa_sqrt_E1_crit": "0.4275166100539546985146788",
+        "lam": 100.0,
+        "quad_error": 0.0
+      }
+    ],
+    "n3_n5_unshifted_duality_verified": true,
+    "n4_exact_bessel_J0Y0": [
+      {
+        "E1_times_Q4_exact": "28.67534153972827074318707",
+        "k1_bessel_root": "7.573023377717550759836989",
+        "kappa_sqrt_E1_crit": "7.573023377717550759836989",
+        "lam": 2.0,
+        "optimality_gap_pct": 0.3026762944158074,
+        "quad_error": 1.0271676710248873e-74,
+        "sine_upper_bound": "28.76213500091179699656686"
+      },
+      {
+        "E1_times_Q4_exact": "4.876661062375357455344762",
+        "k1_bessel_root": "3.123030919595692205078466",
+        "kappa_sqrt_E1_crit": "3.123030919595692205078466",
+        "lam": 4.0,
+        "optimality_gap_pct": 1.1922325014115718,
+        "quad_error": 2.629806096368159e-75,
+        "sine_upper_bound": "4.934802200544679309417245"
+      },
+      {
+        "E1_times_Q4_exact": "1.198862294030821146664758",
+        "k1_bessel_root": "1.548458778289445551273738",
+        "kappa_sqrt_E1_crit": "1.548458778289445551273738",
+        "lam": 9.0,
+        "optimality_gap_pct": 2.9059430994543427,
+        "quad_error": 2.324491393294671e-76,
+        "sine_upper_bound": "1.233700550136169827354311"
+      },
+      {
+        "E1_times_Q4_exact": "0.5247195868374550297433056",
+        "k1_bessel_root": "1.024421384819211034165363",
+        "kappa_sqrt_E1_crit": "1.024421384819211034165363",
+        "lam": 16.0,
+        "optimality_gap_pct": 4.496071686748104,
+        "quad_error": 2.0328520293931418e-77,
+        "sine_upper_bound": "0.5483113556160754788241384"
+      },
+      {
+        "E1_times_Q4_exact": "0.2912304543191087204216511",
+        "k1_bessel_root": "0.7631912660914152788764654",
+        "kappa_sqrt_E1_crit": "0.7631912660914152788764654",
+        "lam": 25.0,
+        "optimality_gap_pct": 5.9041501188928125,
+        "quad_error": 4.8082437709177255e-77,
+        "sine_upper_bound": "0.3084251375340424568385778"
+      },
+      {
+        "E1_times_Q4_exact": "0.05491094903564321033678211",
+        "k1_bessel_root": "0.3313938715053228329292382",
+        "kappa_sqrt_E1_crit": "0.3313938715053228329292382",
+        "lam": 100.0,
+        "optimality_gap_pct": 10.94961028226942,
+        "quad_error": 9.430325503905429e-78,
+        "sine_upper_bound": "0.06092348395734171986934871"
+      }
+    ],
+    "n5_exact_spherical_bessel_half": [
+      {
+        "E1_times_Q5_exact_unshifted": "28.76213500091179699656686",
+        "k1_exact": "7.584475591748159485478524",
+        "kappa_sqrt_E1_crit_delta0": "6.923647280746350117871284",
+        "lam": 2.0,
+        "quad_error": 1.349401336733507e-79
+      },
+      {
+        "E1_times_Q5_exact_unshifted": "4.934802200544679309417245",
+        "k1_exact": "3.141592653589793238462643",
+        "kappa_sqrt_E1_crit_delta0": "2.867868604772738220918323",
+        "lam": 4.0,
+        "quad_error": 8.433758354584419e-81
+      },
+      {
+        "E1_times_Q5_exact_unshifted": "1.233700550136169827354311",
+        "k1_exact": "1.570796326794896619231322",
+        "kappa_sqrt_E1_crit_delta0": "1.433934302386369110459162",
+        "lam": 9.0,
+        "quad_error": 2.1084395886461046e-81
+      },
+      {
+        "E1_times_Q5_exact_unshifted": "0.5483113556160754788241384",
+        "k1_exact": "1.047197551196597746154214",
+        "kappa_sqrt_E1_crit_delta0": "0.9559562015909127403061078",
+        "lam": 16.0,
+        "quad_error": 1.0542197943230523e-81
+      },
+      {
+        "E1_times_Q5_exact_unshifted": "0.3084251375340424568385778",
+        "k1_exact": "0.7853981633974483096156608",
+        "kappa_sqrt_E1_crit_delta0": "0.7169671511931845552295809",
+        "lam": 25.0,
+        "quad_error": 5.271098971615262e-82
+      },
+      {
+        "E1_times_Q5_exact_unshifted": "0.06092348395734171986934871",
+        "k1_exact": "0.3490658503988659153847382",
+        "kappa_sqrt_E1_crit_delta0": "0.3186520671969709134353693",
+        "lam": 100.0,
+        "quad_error": 6.588873714519077e-83
+      }
+    ],
+    "n6_exact_bessel_J1Y1": [
+      {
+        "E1_times_Q6_exact_unshifted": "29.02249907906394568566079",
+        "k1_bessel1_root": "7.618726806896798775075892",
+        "kappa_sqrt_E1_crit_delta0": "6.598010959266127085059632",
+        "lam": 2.0,
+        "quad_error": 4.447087045338946e-75
+      },
+      {
+        "E1_times_Q6_exact_unshifted": "5.109056672332970532646217",
+        "k1_bessel1_root": "3.196578380810635005395254",
+        "kappa_sqrt_E1_crit_delta0": "2.7683180829701372665506",
+        "lam": 4.0,
+        "quad_error": 7.848202512025622e-76
+      },
+      {
+        "E1_times_Q6_exact_unshifted": "1.337619849572181566678555",
+        "k1_bessel1_root": "1.635615999904734098146519",
+        "kappa_sqrt_E1_crit_delta0": "1.416485006753785710545544",
+        "lam": 9.0,
+        "quad_error": 5.2700025830291656e-76
+      },
+      {
+        "E1_times_Q6_exact_unshifted": "0.6181345626627003046622378",
+        "k1_bessel1_root": "1.111876398402898292820021",
+        "kappa_sqrt_E1_crit_delta0": "0.9629132068852573677391626",
+        "lam": 16.0,
+        "quad_error": 7.965368499966686e-77
+      },
+      {
+        "E1_times_Q6_exact_unshifted": "0.3588312299171757728695196",
+        "k1_bessel1_root": "0.8471496088852024877260262",
+        "kappa_sqrt_E1_crit_delta0": "0.7336530821006367579698599",
+        "lam": 25.0,
+        "quad_error": 7.677461074137061e-77
+      },
+      {
+        "E1_times_Q6_exact_unshifted": "0.07765510387552553995610944",
+        "k1_bessel1_root": "0.3940941610212603491374323",
+        "kappa_sqrt_E1_crit_delta0": "0.3412955549275265757986678",
+        "lam": 100.0,
+        "quad_error": 9.581803710602223e-78
+      }
+    ],
+    "shell_hypothesis_note": "If M contains {R_1 < |p| < R_2} and E_1 = R_1^2/2 + M < E_2 = R_2^2/2, then supp(rho) subset [E_1, E_2] lies inside M; by approximation of the Dirichlet eigenfunction in C_c^infty((E_1, E_2)), any non-constant potential violates D >= 0 whenever mu_n(E_2/E_1) < ((n-2)/n)*(1-M/E_1)^{max(0,(n-4)/2)}*kappa^2*E_1, where kappa = ||grad_q u||_{L^2} / ||u_t||_{L^2}."
+  },
+  "theorem": "T5",
+  "title": "Quantitative finite-shell Bialy Hopf rigidity (n>=3) and n=2 barrier"
+}
